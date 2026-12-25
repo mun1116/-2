@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>にゃーーーんとパズル</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="title-wrap">
+        <span class="badge" id="stage-badge">STAGE 1</span>
+        <h1 class="stage-name" id="stage-name">読み込み中...</h1>
+      </div>
+      <button class="icon-btn" id="btn-stages" title="ステージ選択" aria-label="ステージ選択">☰</button>
+    </header>
+
+    <div class="stats-bar">
+      <div class="stat">
+        <span class="stat-label">マス</span>
+        <span class="stat-value"><span id="filled-count">1</span> / <span id="total-count">0</span></span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">のびた長さ</span>
+        <span class="stat-value" id="moves-count">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">目標</span>
+        <span class="stat-value" id="par-count">-</span>
+      </div>
+    </div>
+
+    <main class="board-wrap">
+      <canvas id="game-canvas"></canvas>
+      <p class="hint-text" id="hint-text">ネコをドラッグして全マスを埋めながらお皿を目指そう！</p>
+    </main>
+
+    <footer class="controls">
+      <button class="btn" id="btn-undo">↩ 1手戻す</button>
+      <button class="btn" id="btn-hint">💡 ヒント</button>
+      <button class="btn btn-accent" id="btn-retry">↻ やり直し</button>
+    </footer>
+  </div>
+
+  <!-- クリアモーダル -->
+  <div class="modal hidden" id="clear-modal">
+    <div class="modal-card">
+      <div class="modal-emoji">🐾✨</div>
+      <h2>もぐもぐクリア！</h2>
+      <p id="clear-message">全マスをきれいに埋めてお皿に到着したにゃ！</p>
+      <div class="modal-actions">
+        <button class="btn" id="btn-modal-retry">もう一度</button>
+        <button class="btn btn-primary" id="btn-next-stage">次のステージへ →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ステージ選択モーダル -->
+  <div class="modal hidden" id="stages-modal">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <h2>ステージ選択</h2>
+        <button class="icon-btn" id="btn-close-stages" aria-label="閉じる">✕</button>
+      </div>
+      <div class="stages-grid" id="stages-grid"></div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

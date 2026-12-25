@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "id": "stage-001",
+      "name": "はじめのひと伸び",
+      "difficulty": 1,
+      "size": {
+        "cols": 4,
+        "rows": 3
+      },
+      "head": {
+        "x": 1,
+        "y": 2,
+        "dir": "right"
+      },
+      "goal": {
+        "x": 0,
+        "y": 1
+      },
+      "walls": [
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "fillAllWalkable": true,
+      "parMoves": 8,
+      "solutionHint": [
+        "right",
+        "right",
+        "up",
+        "up",
+        "left",
+        "left",
+        "left",
+        "down"
+      ]
+    },
+    {
+      "id": "stage-002",
+      "name": "ぐるっと回り道",
+      "difficulty": 1,
+      "size": {
+        "cols": 4,
+        "rows": 4
+      },
+      "head": {
+        "x": 3,
+        "y": 3,
+        "dir": "left"
+      },
+      "goal": {
+        "x": 3,
+        "y": 0
+      },
+      "walls": [
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 2
+        }
+      ],
+      "fillAllWalkable": true,
+      "parMoves": 11,
+      "solutionHint": [
+        "left",
+        "left",
+        "left",
+        "up",
+        "up",
+        "up",
+        "right",
+        "down",
+        "right",
+        "up",
+        "right"
+      ]
+    },
+    {
+      "id": "stage-003",
+      "name": "お皿までまっすぐ？",
+      "difficulty": 1,
+      "size": {
+        "cols": 4,
+        "rows": 4
+      },
+      "head": {
+        "x": 0,
+        "y": 1,
+        "dir": "right"
+      },
+      "goal": {
+        "x": 1,
+        "y": 0
+      },
+      "walls": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 3
+        }
+      ],
+      "fillAllWalkable": true,
+      "parMoves": 12,
+      "solutionHint": [
+        "right",
+        "down",
+        "down",
+        "right",
+        "right",
+        "up",
+        "left",
+        "up",
+        "right",
+        "up",
+        "left",
+        "left"
+      ]
+    },
+    {
+      "id": "stage-004",
+      "name": "くねくね廊下",
+      "difficulty": 2,
+      "size": {
+        "cols": 5,
+        "rows": 4
+      },
+      "head": {
+        "x": 0,
+        "y": 3,
+        "dir": "right"
+      },
+      "goal": {
+        "x": 4,
+        "y": 3
+      },
+      "walls": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 3
+        }
+      ],
+      "fillAllWalkable": true,
+      "parMoves": 14,
+      "solutionHint": [
+        "right",
+        "right",
+        "up",
+        "left",
+        "up",
+        "right",
+        "up",
+        "right",
+        "right",
+        "down",
+        "left",
+        "down",
+        "right",
+        "down"
+      ]
+    },
+    {
+      "id": "stage-005",
+      "name": "まんなかの柱",
+      "difficulty": 2,
+      "size": {
+        "cols": 5,
+        "rows": 4
+      },
+      "head": {
+        "x": 1,
+        "y": 2,
+        "dir": "up"
+      },
+      "goal": {
+        "x": 0,
+        "y": 0
+      },
+      "walls": [
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 3
+        }
+      ],
+      "fillAllWalkable": true,
+      "parMoves": 15,
+      "solutionHint": [
+        "up",
+        "up",
+        "right",
+        "right",
+        "down",
+        "right",
+        "down",
+        "left",
+        "down",
+        "left",
+        "left",
+        "left",
+        "up",
+        "up",
+        "up"
+      ]
+    },
+    {
+      "id": "stage-006",
+      "name": "ジグザグの部屋",
+      "difficulty": 2,
+      "size": {
+        "cols": 5,
+        "rows": 5
+      },
+      "head": {
+        "x": 0,
+        "y": 2,
+        "dir": "up"
+      },
+      "goal": {
+        "x": 4,
+        "y": 1
+      },
+      "walls": [
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 4
+        },
+        {
+          "x": 1,
+          "y": 4
+        },
+        {
+          "x": 2,
+          "y": 4
+        }
+      ],
+      "fillAllWalkable": true,
+      "parMoves": 17,
+      "solutionHint": [
+        "up",
+        "up",
+        "right",
+        "right",
+        "down",
+        "left",
+        "down",
+        "down",
+        "right",
+        "up",
+        "right",
+        "down",
+        "down",
+        "right",
+        "up",
+        "up",
+        "up"
+      ]
+    },
+    {
+      "id": "stage-007",
+      "name": "うずまき散歩",
+      "difficulty": 3,
+      "size": {
+        "cols": 5,
+        "rows": 5
+      },
+      "head": {
+        "x": 0,
+        "y": 4,
+        "dir": "up"
+      },
+      "goal": {
+        "x": 4,
+        "y": 1
+      },
+      "walls": [
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 4
+        },
+        {
+          "x": 4,
+          "y": 4
+        }
+      ],
+      "fillAllWalkable": true,
+      "parMoves": 19,
+      "solutionHint": [
+        "up",
+        "right",
+        "right",
+        "down",
+        "right",
+        "up",
+        "up",
+        "left",
+        "up",
+        "left",
+        "down",
+        "left",
+        "up",
+        "up",
+        "right",
+        "right",
+        "right",
+        "down",
+        "right"
+      ]
+    },
+    {
+      "id": "stage-008",
+      "name": "ふたつの壁",
+      "difficulty": 3,
+      "size": {
+        "cols": 5,
+        "rows": 5
+      },
+      "head": {
+        "x": 2,
+        "y": 3,
+        "dir": "down"
+      },
+      "goal": {
+        "x": 0,
+        "y": 1
+      },
+      "walls": [
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 4
+        },
+        {
+          "x": 4,
+          "y": 4
+        }
+      ],
+      "fillAllWalkable": true,
+      "parMoves": 20,
+      "solutionHint": [
+        "down",
+        "left",
+        "left",
+        "up",
+        "right",
+        "up",
+        "up",
+        "right",
+        "down",
+        "right",
+        "down",
+        "right",
+        "up",
+        "up",
+        "up",
+        "left",
+        "left",
+        "left",
+        "left",
+        "down"
+      ]
+    },
+    {
+      "id": "stage-009",
+      "name": "すき間をぬって",
+      "difficulty": 4,
+      "size": {
+        "cols": 6,
+        "rows": 5
+      },
+      "head": {
+        "x": 1,
+        "y": 3,
+        "dir": "right"
+      },
+      "goal": {
+        "x": 0,
+        "y": 4
+      },
+      "walls": [
+        {
+          "x": 5,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 5,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 3
+        }
+      ],
+      "fillAllWalkable": true,
+      "parMoves": 22,
+      "solutionHint": [
+        "right",
+        "up",
+        "left",
+        "up",
+        "left",
+        "up",
+        "right",
+        "right",
+        "right",
+        "right",
+        "down",
+        "down",
+        "right",
+        "down",
+        "down",
+        "left",
+        "up",
+        "left",
+        "down",
+        "left",
+        "left",
+        "left"
+      ]
+    },
+    {
+      "id": "stage-010",
+      "name": "おおきなごちそう",
+      "difficulty": 4,
+      "size": {
+        "cols": 6,
+        "rows": 6
+      },
+      "head": {
+        "x": 5,
+        "y": 4,
+        "dir": "up"
+      },
+      "goal": {
+        "x": 2,
+        "y": 5
+      },
+      "walls": [
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 4
+        },
+        {
+          "x": 2,
+          "y": 4
+        },
+        {
+          "x": 3,
+          "y": 4
+        },
+        {
+          "x": 4,
+          "y": 4
+        },
+        {
+          "x": 3,
+          "y": 5
+        },
+        {
+          "x": 4,
+          "y": 5
+        },
+        {
+          "x": 5,
+          "y": 5
+        }
+      ],
+      "fillAllWalkable": true,
+      "parMoves": 26,
+      "solutionHint": [
+        "up",
+        "up",
+        "left",
+        "left",
+        "down",
+        "left",
+        "left",
+        "up",
+        "right",
+        "up",
+        "right",
+        "right",
+        "right",
+        "up",
+        "left",
+        "left",
+        "left",
+        "left",
+        "left",
+        "down",
+        "down",
+        "down",
+        "down",
+        "down",
+        "right",
+        "right"
+      ]
+    }
+  ]
+}
